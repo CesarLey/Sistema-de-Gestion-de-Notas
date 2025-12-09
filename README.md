@@ -79,46 +79,120 @@ Este proyecto implementa todos los métodos esenciales de la clase `Dictionary`:
 
 1.  **Clonar el repositorio** (o descargar el código):
     ```bash
-    git clone https://github.com/tu-usuario/Sistema-Gestion-Notas.git
+    git clone https://github.com/CesarLey/Sistema-de-Gestion-de-Notas.git
     ```
 
 2.  **Navegar al directorio del proyecto**:
     ```bash
-    cd Sistema-Gestion-Notas
+    cd Sistema-de-Gestion-de-Notas
     ```
 
 3.  **Ejecutar la aplicación**:
+    
+    **Opción A - Usar el script de ejecución (Recomendado)**:
     ```bash
+    .\EJECUTAR_APP.bat
+    ```
+    
+    **Opción B - Compilar y ejecutar manualmente**:
+    ```bash
+    dotnet build
     dotnet run
     ```
-    *O abrir directamente el archivo `.exe` en la carpeta `bin/Release`.*
+    
+    **Opción C - Crear acceso directo en el escritorio**:
+    ```powershell
+    .\crear_acceso_directo.ps1
+    ```
+    
+    *O abrir directamente el archivo `.exe` en la carpeta `bin/Release/net9.0-windows/`.*
 
 ---
 
 ## 🎮 Guía de Uso
 
 1.  **Agregar Alumno**: Ingrese el nombre y la calificación (0-10) en la sección azul y presione "Agregar".
-2.  **Buscar**: Escriba el nombre en la sección verde para ver su nota y estado actual.
+2.  **Buscar**: Escriba el nombre en la sección verde para ver su nota y estado actual (Aprobado/Reprobado).
 3.  **Modificar**: Si necesita corregir una nota, use la sección naranja. El sistema actualizará el registro existente.
-4.  **Estadísticas**: Presione "Calcular Estadísticas" para ver un resumen del rendimiento del grupo.
-5.  **Ordenar**: Utilice los botones morados para organizar la lista por nombre o por calificación.
+4.  **Eliminar**: Para remover un alumno del sistema, use la sección roja indicando el nombre del alumno.
+5.  **Estadísticas**: Presione "Calcular Estadísticas" para ver un resumen completo del rendimiento del grupo:
+    - Promedio general del grupo
+    - Mejor estudiante y su calificación
+    - Peor estudiante y su calificación
+    - Porcentaje de aprobación
+6.  **Ordenar**: Utilice los botones morados para organizar la lista por nombre (A-Z) o por calificación (Mayor a Menor).
+7.  **Limpiar**: Utilice el botón "Limpiar Lista" para eliminar todos los registros y comenzar de nuevo.
+
+---
+
+## 📁 Estructura del Proyecto
+
+```
+Sistema-de-Gestion-de-Notas/
+│
+├── Form1.cs                      # Lógica principal de la aplicación
+├── Form1.Designer.cs             # Diseño de la interfaz gráfica
+├── Program.cs                    # Punto de entrada de la aplicación
+├── DiccionarioAppGUI.csproj      # Archivo de configuración del proyecto
+├── DiccionarioPrograma.sln       # Solución de Visual Studio
+├── EJECUTAR_APP.bat              # Script para ejecutar la aplicación
+├── crear_acceso_directo.ps1      # Script para crear acceso directo
+├── README.md                     # Documentación del proyecto
+├── REPORTE_METODOS_Y_PRUEBAS.md  # Documentación técnica detallada
+└── .gitignore                    # Archivos ignorados por Git
+```
 
 ---
 
 ## 📸 Capturas de Pantalla
 
-*(Espacio reservado para capturas de pantalla de la aplicación en funcionamiento)*
+*(Las capturas de pantalla se pueden agregar ejecutando la aplicación y tomando screenshots)*
 
-| Pantalla Principal | Estadísticas |
-|:------------------:|:------------:|
-| ![Main](https://via.placeholder.com/400x300?text=Interfaz+Principal) | ![Stats](https://via.placeholder.com/400x300?text=Estadisticas) |
+---
+
+## 📚 Documentación Adicional
+
+Para información técnica detallada sobre los métodos implementados y las pruebas realizadas, consulte el archivo [REPORTE_METODOS_Y_PRUEBAS.md](REPORTE_METODOS_Y_PRUEBAS.md).
+
+---
+
+## 🤝 Contribuciones
+
+Las contribuciones son bienvenidas. Si deseas mejorar este proyecto:
+
+1. Haz un Fork del repositorio
+2. Crea una rama para tu feature (`git checkout -b feature/nueva-funcionalidad`)
+3. Commit tus cambios (`git commit -m 'Agregar nueva funcionalidad'`)
+4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
+5. Abre un Pull Request
 
 ---
 
 ## 👤 Autor
 
-Desarrollado por **[Tu Nombre]** como proyecto demostrativo de Estructuras de Datos en C#.
+Desarrollado por **César Ley** como proyecto demostrativo de Estructuras de Datos en C#.
+
+- GitHub: [@CesarLey](https://github.com/CesarLey)
+- Repositorio: [Sistema-de-Gestion-de-Notas](https://github.com/CesarLey/Sistema-de-Gestion-de-Notas)
 
 ---
 
-*Este proyecto es de código abierto y está disponible bajo la Licencia [MIT](LICENSE).*
+## 📝 Licencia
+
+Este proyecto es de código abierto y está disponible para uso educativo y demostrativo.
+
+---
+
+## 🏆 Características Destacadas
+
+- ✅ Implementación completa de métodos Dictionary en C#
+- ✅ Validación robusta de datos
+- ✅ Interfaz gráfica intuitiva y moderna
+- ✅ Estadísticas en tiempo real
+- ✅ Múltiples opciones de ordenamiento
+- ✅ Scripts de instalación y ejecución incluidos
+- ✅ Documentación técnica completa
+
+---
+
+*Última actualización: Diciembre 2025*
